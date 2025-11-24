@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Menu, X, Cpu, ShoppingCart, ChevronDown } from 'lucide-react';
+import { Menu, X, ShoppingCart, ChevronDown } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
 const Header = () => {
@@ -18,15 +18,20 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           
-          {/* === 1. IZQUIERDA: LOGO === */}
+{/* =======================================
+              1. ZONA IZQUIERDA (LOGO DE IMAGEN) 
+          ======================================= */}
           <div className="flex-1 flex justify-start">
             <Link to="/" className="flex items-center group" onClick={closeMobileMenu}>
-              <div className="w-8 h-8 bg-korion-600 rounded flex items-center justify-center text-white mr-2 shadow-lg group-hover:scale-110 transition-transform">
-                <Cpu size={20} />
-              </div>
-              <span className="text-lg font-bold text-korion-900 tracking-tight">
-                KORION<span className="text-korion-600">TECH</span>
-              </span>
+              
+              {/* === LOGO DE IMAGEN (PUBLIC FOLDER) === */}
+              <img 
+                src="/Korion technology logo.png" 
+                alt="Korion Technology Logo" 
+                className="h-10 w-auto mr-2" 
+              />
+              {/* ====================================== */}
+              
             </Link>
           </div>
 
