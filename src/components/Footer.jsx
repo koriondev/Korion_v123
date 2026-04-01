@@ -22,7 +22,7 @@ const Footer = () => {
             <p className="text-slate-400 text-sm leading-relaxed mb-6">
               Tecnología, Control y Futuro.
             </p>
-            <Link to="/legal" className="text-sm text-korion-500 hover:text-white font-medium transition-colors">
+            <Link to="/terms-and-condition" className="text-sm text-korion-500 hover:text-white font-medium transition-colors">
               Políticas y Condiciones
             </Link>
           </div>
