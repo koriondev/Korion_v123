@@ -106,6 +106,16 @@ const TermsAndCondition = () => {
                 <p className="mt-4 text-sm italic">
                   Para ejercer estos derechos, envíenos un correo a <strong>info@korion.do</strong> o escríbanos directamente por WhatsApp solicitando "Baja de datos".
                 </p>
+
+                <h3 className="text-xl font-bold text-slate-900 mt-8">5. Servicios de WhatsApp para otros negocios</h3>
+                <p>
+                  Korion Technology SRL también ofrece, a través de su plataforma Ámbar, servicios de mensajería por WhatsApp a otros negocios. En esos casos tratamos los datos de sus clientes (nombre, teléfono, mensajes y datos de citas) por cuenta del negocio y para prestarle el servicio, como confirmar, recordar, cambiar o cancelar citas.
+                </p>
+
+                <h3 id="data-deletion" className="text-xl font-bold text-slate-900 mt-8 scroll-mt-24">6. Eliminación de datos</h3>
+                <p>
+                  Para solicitar la eliminación de sus datos, escriba a <strong>info@korion.do</strong> con el asunto «Baja de datos» e indique su número de teléfono y el negocio con el que se comunicó. También puede pedirlo por WhatsApp. Podremos conservar los datos que la ley nos obligue a guardar.
+                </p>
               </div>
             </section>
 
@@ -171,7 +181,7 @@ const TermsAndCondition = () => {
             </div>
             
             <p className="text-center text-slate-400 text-xs mt-8">
-              Última actualización: 01 de Abril de 2026.
+              Última actualización: 30 de Diciembre de 2026.
               <br />
               &copy; Korion Technology SRL. Todos los derechos reservados.
             </p>
